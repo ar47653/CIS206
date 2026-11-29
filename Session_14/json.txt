@@ -1,0 +1,123 @@
+[
+
+  {
+
+   "title": "To Kill a Mockingbird",
+
+   "author": "Harper Lee",
+
+   "year": 1960,
+
+   "available": true
+
+  },
+
+  {
+
+   "title": "1984",
+
+   "author": "George Orwell",
+
+   "year": 1949,
+
+   "available": false
+
+  },
+
+  {
+
+   "title": "The Great Gatsby",
+
+   "author": "F. Scott Fitzgerald",
+
+   "year": 1925,
+
+   "available": true
+
+  },
+
+  {
+
+   "title": "Frankenstein",
+
+   "author": "Mary Shelley",
+
+   "year": 1818,
+
+   "available": true
+
+  },
+
+  {
+
+   "title": "Of Mice and Men",
+
+   "author": "John Steinbeck",
+
+   "year": 1937,
+
+   "available": true
+
+  },
+
+  {
+
+   "title": "Animal Farm",
+
+   "author": "George Orwell",
+
+   "year": 1945,
+
+   "available": false
+
+  },
+
+  {
+
+   "title": "The Catcher in the Rye",
+
+   "author": "J.D. Salinger",
+
+   "year": 1951,
+
+   "available": true
+
+  },
+
+  {
+
+   "title": "Lord of the Flies",
+
+   "author": "William Golding",
+
+   "year": 1954,
+
+   "available": true
+
+  },
+
+  {
+
+   "title": "Fahrenheit 451",
+
+   "author": "Ray Bradbury",
+
+   "year": 1953,
+
+   "available": true
+
+  },
+
+  {
+
+   "title": "The Outsiders",
+
+   "author": "S.E. Hinton",
+
+   "year": 1967,
+
+   "available": true
+
+  }
+
+]
