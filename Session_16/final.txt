@@ -1,0 +1,47 @@
+[
+  {
+   "DesignID": "Lip Balm A",
+   "Sales": "Sean R",
+   "Customer": "Beauty-A",
+   "Designer": "John C",
+   "Design": "Straight Tuck Carton",
+   "Project Manager": "Bill W",
+   "Layout": "28x40"
+  },
+  {
+   "DesignID": "Make Up Kit",
+   "Sales": "Sean R",
+   "Customer": "Beauty-A",	
+   "Designer": "Daniel P",
+   "Design": "Straight Tuck Carton",
+   "Project Manager": "Kevin S",
+   "Layout": "28x40"
+  },
+  {
+   "DesignID": "Double Stack",
+   "Sales": "Phil L",
+   "Customer": "Burger Hill",
+   "Designer": "John C",
+   "Design": "Auto Bottom Carton",
+   "Project Manager": "Kevin S",
+   "Layout": "20x35"
+  },
+  {
+   "DesignID": "Red Booster",
+   "Sales": "Phil L",
+   "Customer": "Collecta Card",
+   "Designer": "Mike D",
+   "Design": "Sleeve",
+   "Project Manager": "Bill W",
+   "Layout": "20x28"
+  },
+  {
+   "DesignID": "Cologne Sample",
+   "Sales": "Maria M",
+   "Customer": "Ocean BreeZ",
+   "Designer": "Mike D",
+   "Design": "Straight Tuck Carton",
+   "Project Manager": "Bill W",
+   "Layout": "28x40"
+  }
+]
